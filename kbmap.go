@@ -72,7 +72,7 @@ func (km *KeyboardMapping) Lookup(detail xproto.Keycode, state uint16) Key {
 			sym = shifted
 		}
 	} else if state&xproto.ModMaskShift != 0 {
-		sym = unshifted
+		sym = shifted
 		// In X11, a zero keysym when shift is down means to use what the
 		// keysym is when shift is up.
 		if sym == 0 {
